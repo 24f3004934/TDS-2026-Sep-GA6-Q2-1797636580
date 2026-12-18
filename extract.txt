@@ -1,0 +1,6 @@
+Automated instructions:
+1. Fetch chart page.
+2. Extract date codes and values.
+3. Format as JSON.
+4. Push to GitHub repo including README.md and extract.txt.
+5. Submit permalink to report.json.
